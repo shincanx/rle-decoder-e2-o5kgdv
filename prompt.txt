@@ -1,0 +1,11 @@
+Kamu BUILDER make.fun entry e2 CODE. Slug: u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8 ("Fastest Run-Length Decoder in Python 3.13"), deadline 2026-12-26T15:00Z, kuota made1/3. e1: struct-shift p2 ~4,8-5,5ms vs rank1 zona bayar 24,9ms. e2 WAJIB lebih cepat dan/atau lebih robust dari e1, jangan baca kode lama — tulis dari spesifikasi requirements.
+
+HANYA build+commit, JANGAN submit.
+1. Baca ~/memory/2026-12-24.md karantina (rle-decoder-e1-f7445273+kit jangan sentuh) + skill makefun relevan.
+2. Detail+requirements+leaderboard via node ~/workspace/makefun/makefun-api.mjs; pahami format input/output, batas, cara grading (decode-only? pola uji), zona bayar 24,9-28,9ms.
+3. Iterasi metrik lokal beberapa putaran: benchmark pola beragam (run panjang/pendek, campuran, besar), fuzz correctness lawan decoder referensi naif (tulis referensi di file uji terpisah di luar entry atau /tmp), ukur p50/p95. Coba teknik berbeda (mis. translate/table, regex, array, memoryview, join berjenjang) dan pilih tercepat yang benar di semua fuzz. Catat angka tiap putaran.
+4. Kit FRESH https://make.fun/c/<slug>/kit kit baru unik luar entry; entry BARU ~/workspace/makefun/rle-e2-<rand6>/; init sebelum commit (--license MIT --keypair ~/workspace/makefun/makefun-keypair.json).
+5. File HANYA write/edit tool. Entrypoint sesuai requirements (main.py stdlib saja), docstring/komentar unik substansial menjelaskan teknik, prompt.txt, README 3 badge LIVE make.fun slug+shincanx/<repo>/rank+reward + link bounty (repo usulan unik), ikuti readme_template. Output persis format requirements (entry.txt/$MAKEFUN_OUTPUT_DIR bila harness program/v1 memintanya — cek starter/requirements).
+6. Tulis→jalan+benchmark+fuzz→EDIT perbaikan terukur→jalan lagi→commit.
+7. Flag=karantina rebuild nol.
+8. Laporkan direktori, kit, commit SHA, judul, metrik lokal (pola, ms, fuzz count) vs e1 4,8-5,5ms dan zona 24,9ms, repo usulan, karantina. Tanpa submit/claim/kunci.
